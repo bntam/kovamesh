@@ -59,6 +59,6 @@
     <text x="40" y="410" fill="#8A9BB5">No mocks. No “looks fine to me”. Every check executes against a running build.</text>
     <text x="40" y="436" fill="#8A9BB5">Open source: kovamesh-verify CLI runs the same checks locally and in CI. MIT licensed.</text>
     <rect x="40" y="462" width="1120" height="1" fill="#24344F"/>
-    <text x="40" y="492" fill="#00E5A0">kovamesh.dev  ·  github.com/bntam/kovamesh-verify  ·  ngoctam.699@gmail.com</text>
+    <text x="40" y="492" fill="#00E5A0">kovamesh.tech  ·  github.com/bntam/kovamesh-verify  ·  founders@kovamesh.tech</text>
   </g>
 </svg>

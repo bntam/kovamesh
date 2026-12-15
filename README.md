@@ -1,7 +1,7 @@
 # KovaMesh — Website
 
 Production-ready static website for **KovaMesh** — multi-agent QA that actually runs your code.
-Live at **https://bntam.github.io/kovamesh/** · Contact: ngoctam.699@gmail.com · Future custom domain: https://kovamesh.dev
+Live at **https://kovamesh.tech/** · Contact: founders@kovamesh.tech · Future custom domain: https://kovamesh.tech
 
 Zero build step, zero framework, zero dependencies at runtime. Plain HTML + CSS + vanilla JS.
 The only external resource is none by default — the architecture diagram is a local SVG
@@ -40,8 +40,8 @@ npx --yes serve .
 ```bash
 # repo: https://github.com/bntam/kovamesh — push this folder's contents to the repo root
 # then: Settings → Pages → Deploy from a branch → main, folder `/`
-# Live at: https://bntam.github.io/kovamesh/
-# Later, attach the custom domain in Settings → Pages → Custom domain: `kovamesh.dev`
+# Live at: https://kovamesh.tech/
+# Later, attach the custom domain in Settings → Pages → Custom domain: `kovamesh.tech`
 git add . && git commit -m "Deploy KovaMesh site" && git push
 ```
 
@@ -51,7 +51,7 @@ git add . && git commit -m "Deploy KovaMesh site" && git push
 npx wrangler pages deploy . --project-name kovamesh
 ```
 
-Then in the Cloudflare dashboard, attach the custom domain `kovamesh.dev`
+Then in the Cloudflare dashboard, attach the custom domain `kovamesh.tech`
 (Pages → kovamesh → Custom domains → Set up a custom domain).
 
 ### Vercel
@@ -60,8 +60,8 @@ Then in the Cloudflare dashboard, attach the custom domain `kovamesh.dev`
 vercel --prod
 ```
 
-Then attach the domain: `vercel domains add kovamesh.dev` (or in the dashboard:
-Project → Settings → Domains → `kovamesh.dev`), and set the DNS records Vercel shows.
+Then attach the domain: `vercel domains add kovamesh.tech` (or in the dashboard:
+Project → Settings → Domains → `kovamesh.tech`), and set the DNS records Vercel shows.
 
 ## Validate before deploying
 
@@ -76,7 +76,7 @@ then prints the three deploy commands above. Fix any `FAIL` line before deployin
 ## Notes
 
 - All internal links are relative, so the site works identically at
-  `bntam.github.io/kovamesh/`, at `kovamesh.dev` (once attached), on a `*.pages.dev` / `*.vercel.app` preview URL, and locally.
+  `kovamesh.tech/`, at `kovamesh.tech` (once attached), on a `*.pages.dev` / `*.vercel.app` preview URL, and locally.
 - SEO: title, meta description, OpenGraph + Twitter cards (1200×630 image),
   favicon `assets/logo-mark.svg`.
 - Benchmarks on the homepage are labelled as an early internal pilot
